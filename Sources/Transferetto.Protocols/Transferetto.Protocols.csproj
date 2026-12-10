@@ -1,5 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
+    <PackageVersion>2.0.5</PackageVersion>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`Windows`))' ">
       netstandard2.0;net472;net8.0
     </TargetFrameworks>
@@ -9,9 +10,9 @@
     <AssemblyName>Transferetto.Protocols</AssemblyName>
     <Title>Transferetto Protocol Providers</Title>
     <Description>FTP, FTPS, FXP, SFTP, SCP, and SSH providers and protocol operations for Transferetto.</Description>
-    <VersionPrefix>2.0.4</VersionPrefix>
-    <AssemblyVersion>2.0.4</AssemblyVersion>
-    <FileVersion>2.0.4</FileVersion>
+    <VersionPrefix>2.0.5</VersionPrefix>
+    <AssemblyVersion>2.0.5</AssemblyVersion>
+    <FileVersion>2.0.5</FileVersion>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <PackageId>Transferetto.Protocols</PackageId>
     <PackageProjectUrl>https://github.com/EvotecIT/Transferetto</PackageProjectUrl>
