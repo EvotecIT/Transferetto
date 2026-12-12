@@ -73,7 +73,7 @@ Build-Module -ModuleName 'Transferetto' {
         NETProjectName                    = 'Transferetto.PowerShell'
         NETBinaryModule                   = 'Transferetto.PowerShell.dll'
         NETConfiguration                  = 'Release'
-        NETFramework                      = 'net8.0', 'net472'
+        NETFramework                      = 'net10.0', 'net472'
         NETHandleAssemblyWithSameName     = $true
         NETAssemblyLoadContext            = $true
         NETAssemblyTypeAcceleratorMode    = 'None'

@@ -1,5 +1,7 @@
 # Transferetto - File and object transfer for .NET and PowerShell
 
+The library targets .NET 10, .NET Framework 4.7.2, and .NET Standard 2.0. The PowerShell module supports Windows PowerShell 5.1 and PowerShell 7.6 and later.
+
 <p align="center">
   <a href="https://www.powershellgallery.com/packages/Transferetto"><img src="https://img.shields.io/powershellgallery/v/Transferetto.svg?style=flat-square" alt="PowerShell Gallery version"></a>
   <a href="https://www.nuget.org/packages/Transferetto"><img src="https://img.shields.io/nuget/v/Transferetto.svg?style=flat-square" alt="NuGet version"></a>

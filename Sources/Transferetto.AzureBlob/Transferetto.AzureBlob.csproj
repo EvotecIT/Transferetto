@@ -1,18 +1,18 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <PackageVersion>2.0.5</PackageVersion>
+    <PackageVersion>2.0.6</PackageVersion>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`Windows`))' ">
-      netstandard2.0;net472;net8.0
+      netstandard2.0;net472;net10.0
     </TargetFrameworks>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`OSX`))' Or '$([MSBuild]::IsOsPlatform(`Linux`))' ">
-      netstandard2.0;net8.0
+      netstandard2.0;net10.0
     </TargetFrameworks>
     <AssemblyName>Transferetto.AzureBlob</AssemblyName>
     <Title>Transferetto Azure Blob Provider</Title>
     <Description>Azure Blob Storage data transfer provider for Transferetto.</Description>
-    <VersionPrefix>2.0.5</VersionPrefix>
-    <AssemblyVersion>2.0.5</AssemblyVersion>
-    <FileVersion>2.0.5</FileVersion>
+    <VersionPrefix>2.0.6</VersionPrefix>
+    <AssemblyVersion>2.0.6</AssemblyVersion>
+    <FileVersion>2.0.6</FileVersion>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <PackageId>Transferetto.AzureBlob</PackageId>
     <PackageProjectUrl>https://github.com/EvotecIT/Transferetto</PackageProjectUrl>
@@ -36,7 +36,7 @@
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.16" />
     <PackageReference Include="Microsoft.IdentityModel.Abstractions" Version="8.25.0" />
     <PackageReference Include="System.Diagnostics.DiagnosticSource" Version="10.0.15" />
-    <PackageReference Include="System.Formats.Asn1" Version="10.0.15" />
+    <PackageReference Include="System.Formats.Asn1" Version="11.0.1" />
     <PackageReference Include="System.Text.Encodings.Web" Version="10.0.16" />
     <PackageReference Include="System.Text.Json" Version="10.0.16" />
     <ProjectReference Include="..\Transferetto.Core\Transferetto.Core.csproj" />

@@ -65,7 +65,7 @@ jobs:
                   exit 1
 
             - name: Run storage provider integration tests
-              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --verbosity ${{ env.TEST_VERBOSITY }}
+              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --verbosity ${{ env.TEST_VERBOSITY }}
 
     test-windows:
         name: Windows
@@ -89,8 +89,8 @@ jobs:
             - name: Run tests (.NET Framework 4.7.2)
               run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net472 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx
 
-            - name: Run tests (.NET 8.0)
-              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
+            - name: Run tests (.NET 10)
+              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
 
             - name: Summarize failing tests
               if: failure() && env.SUMMARIZE_FAILURES == 'true'
@@ -159,8 +159,8 @@ jobs:
             - name: Build solution
               run: dotnet build Transferetto.sln --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
-            - name: Run tests (.NET 8.0)
-              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
+            - name: Run tests (.NET 10)
+              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
 
             - name: Summarize failing tests
               if: failure() && env.SUMMARIZE_FAILURES == 'true'
@@ -229,8 +229,8 @@ jobs:
             - name: Build solution
               run: dotnet build Transferetto.sln --configuration ${{ env.BUILD_CONFIGURATION }} --no-restore
 
-            - name: Run tests (.NET 8.0)
-              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net8.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
+            - name: Run tests (.NET 10)
+              run: dotnet test Sources/Transferetto.Tests/Transferetto.Tests.csproj --configuration ${{ env.BUILD_CONFIGURATION }} --framework net10.0 --no-build --verbosity ${{ env.TEST_VERBOSITY }} --logger "console;verbosity=${{ env.TEST_VERBOSITY }}" --logger trx --collect:"XPlat Code Coverage"
 
             - name: Summarize failing tests
               if: failure() && env.SUMMARIZE_FAILURES == 'true'

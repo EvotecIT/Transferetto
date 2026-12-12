@@ -1,18 +1,18 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <PackageVersion>2.0.5</PackageVersion>
+    <PackageVersion>2.0.6</PackageVersion>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`Windows`))' ">
-      netstandard2.0;net472;net8.0
+      netstandard2.0;net472;net10.0
     </TargetFrameworks>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`OSX`))' Or '$([MSBuild]::IsOsPlatform(`Linux`))' ">
-      netstandard2.0;net8.0
+      netstandard2.0;net10.0
     </TargetFrameworks>
     <AssemblyName>Transferetto.Core</AssemblyName>
     <Title>Transferetto Core</Title>
     <Description>Provider-neutral streaming, integrity receipts, and endpoint contracts for Transferetto.</Description>
-    <VersionPrefix>2.0.5</VersionPrefix>
-    <AssemblyVersion>2.0.5</AssemblyVersion>
-    <FileVersion>2.0.5</FileVersion>
+    <VersionPrefix>2.0.6</VersionPrefix>
+    <AssemblyVersion>2.0.6</AssemblyVersion>
+    <FileVersion>2.0.6</FileVersion>
     <GeneratePackageOnBuild>False</GeneratePackageOnBuild>
     <PackageId>Transferetto.Core</PackageId>
     <PackageProjectUrl>https://github.com/EvotecIT/Transferetto</PackageProjectUrl>
@@ -31,8 +31,8 @@
     <ProduceReferenceAssembly>False</ProduceReferenceAssembly>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="System.Buffers" Version="4.6.1" Condition="'$(TargetFramework)' != 'net8.0'" />
-    <PackageReference Include="System.Diagnostics.DiagnosticSource" Version="10.0.15" Condition="'$(TargetFramework)' != 'net8.0'" />
+    <PackageReference Include="System.Buffers" Version="4.6.1" Condition="'$(TargetFramework)' != 'net10.0'" />
+    <PackageReference Include="System.Diagnostics.DiagnosticSource" Version="10.0.15" Condition="'$(TargetFramework)' != 'net10.0'" />
     <None Include="README.md" Pack="true" PackagePath="\" />
   </ItemGroup>
 </Project>

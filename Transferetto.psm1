@@ -73,7 +73,7 @@ $Assembly = @(
 $Development = $false
 $DevelopmentPath = [IO.Path]::Combine($PSScriptRoot, 'Sources', 'Transferetto.PowerShell', 'bin', 'Debug')
 $DevelopmentFolderDefault = 'net472'
-$DevelopmentFolderCore = 'net8.0'
+$DevelopmentFolderCore = 'net10.0'
 $BinaryModulePaths = @(
     foreach ($BinaryModule in $BinaryModules) {
         $ModulePath = [IO.Path]::Combine($PSScriptRoot, 'Lib', $LibFolder, $BinaryModule)
