@@ -2,10 +2,10 @@
   <PropertyGroup>
     <PackageVersion>2.0.5</PackageVersion>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`Windows`))' ">
-      netstandard2.0;net472;net8.0
+      netstandard2.0;net472;net10.0
     </TargetFrameworks>
     <TargetFrameworks Condition=" '$([MSBuild]::IsOsPlatform(`OSX`))' Or '$([MSBuild]::IsOsPlatform(`Linux`))' ">
-      netstandard2.0;net8.0
+      netstandard2.0;net10.0
     </TargetFrameworks>
     <AssemblyName>Transferetto.Protocols</AssemblyName>
     <Title>Transferetto Protocol Providers</Title>
@@ -36,9 +36,9 @@
     <PackageReference Include="FluentFTP.GnuTLS" Version="1.0.40" />
     <PackageReference Include="Microsoft.Bcl.AsyncInterfaces" Version="10.0.15" />
     <PackageReference Include="SSH.NET" Version="2026.0.1" />
-    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="10.0.16" />
-    <PackageReference Include="System.Formats.Asn1" Version="10.0.16" />
-    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.15" />
+    <PackageReference Include="Microsoft.Bcl.Cryptography" Version="11.0.1" />
+    <PackageReference Include="System.Formats.Asn1" Version="11.0.1" />
+    <PackageReference Include="System.Text.Encoding.CodePages" Version="10.0.15" Condition="'$(TargetFramework)' != 'net10.0'" />
     <ProjectReference Include="..\Transferetto.Core\Transferetto.Core.csproj" />
   </ItemGroup>
 

@@ -2,7 +2,7 @@
   <PropertyGroup>
     <PackageVersion>2.0.5</PackageVersion>
     <OutputType>Exe</OutputType>
-    <TargetFramework>net8.0</TargetFramework>
+    <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>Transferetto.Cli</AssemblyName>
     <PackAsTool>true</PackAsTool>
     <ToolCommandName>transferetto</ToolCommandName>
