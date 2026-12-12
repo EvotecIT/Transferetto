@@ -1,6 +1,6 @@
 <Project Sdk="Microsoft.NET.Sdk">
   <PropertyGroup>
-    <PackageVersion>2.0.6</PackageVersion>
+    <PackageVersion>2.0.5</PackageVersion>
     <OutputType>Exe</OutputType>
     <TargetFramework>net10.0</TargetFramework>
     <AssemblyName>Transferetto.Cli</AssemblyName>
@@ -8,7 +8,7 @@
     <ToolCommandName>transferetto</ToolCommandName>
     <IsPackable>true</IsPackable>
     <PackageId>Transferetto.Cli</PackageId>
-    <VersionPrefix>2.0.6</VersionPrefix>
+    <VersionPrefix>2.0.5</VersionPrefix>
     <Description>Command-line file and object transfers through Transferetto endpoints.</Description>
     <PackageLicenseExpression>MIT</PackageLicenseExpression>
     <PackageProjectUrl>https://github.com/EvotecIT/Transferetto</PackageProjectUrl>
