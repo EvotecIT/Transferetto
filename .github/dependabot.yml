@@ -8,6 +8,18 @@ updates:
       default-days: 7
       include:
         - '*'
+    ignore:
+      # Keep the platform packages aligned with the .NET 10 and PowerShell 7.6 build.
+      - dependency-name: Microsoft.Bcl.AsyncInterfaces
+        update-types: [version-update:semver-major]
+      - dependency-name: System.Diagnostics.DiagnosticSource
+        update-types: [version-update:semver-major]
+      - dependency-name: System.Text.Encoding.CodePages
+        update-types: [version-update:semver-major]
+      - dependency-name: System.Text.Encodings.Web
+        update-types: [version-update:semver-major]
+      - dependency-name: System.Text.Json
+        update-types: [version-update:semver-major]
     open-pull-requests-limit: 1
     groups:
       all-dependencies:
